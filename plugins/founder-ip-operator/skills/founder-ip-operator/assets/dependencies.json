@@ -24,6 +24,15 @@
       "api_token_required": false
     },
     {
+      "name": "socai",
+      "repository": "https://github.com/socai-io/socai",
+      "license": "Apache-2.0",
+      "role": "可选：借用户已登录的 Chrome 只读查看抖音、小红书上同行近期作品和评论区，用于行情、拆对标和复盘",
+      "inspected_commit": "44a0ec0",
+      "install": "用户本人按 socai.io 安装页安装，技能不代装",
+      "api_token_required": false
+    },
+    {
       "name": "Agent Reach",
       "repository": "https://github.com/Panniantong/Agent-Reach",
       "license": "MIT",
