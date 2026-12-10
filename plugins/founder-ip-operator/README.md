@@ -57,6 +57,10 @@ WorkBuddy 也可以用插件市场方式，在它的对话框里运行（不是�
 /plugin install founder-ip-operator@tuojian-ai
 ```
 
+## WorkBuddy 专家包
+
+WorkBuddy 专家市场里的“创始人IP操盘手”（头衔：短视频操盘手）用的是同一个技能，配置、专家守则和头像在 [expert](expert/README.md) 文件夹。在仓库根目录运行 `python3 plugins/founder-ip-operator/scripts/build_expert.py`，检查通过后会在 output 文件夹生成专家包，到 WorkBuddy 开放平台上传就是更新原来的专家。
+
 ## 装好以后怎么用
 
 第一次用：

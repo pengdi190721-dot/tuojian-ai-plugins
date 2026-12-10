@@ -1,0 +1,67 @@
+{
+  "name": "founder-ip-operator",
+  "version": "2.6.0",
+  "description": "A plain-spoken short-video operator for founders and self-media beginners: IP positioning, topics that start from the peers you already watch, with viral and surprising angles matched to the account type, scripts built on four script types with hooks that do not repeat, benchmark breakdowns, pre-publish scoring, paid promotion and data reviews.",
+  "author": {
+    "name": "彭迪",
+    "email": "398216309@qq.com"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/pengdi190721-dot/tuojian-ai-plugins/tree/main/plugins/founder-ip-operator",
+  "repository": "https://github.com/pengdi190721-dot/tuojian-ai-plugins",
+  "agents": [
+    "./agents/founder-ip-operator.md"
+  ],
+  "skills": [
+    "./skills/founder-ip-operator"
+  ],
+  "expertType": "agent",
+  "agentName": "founder-ip-operator",
+  "plugin": "founder-ip-operator",
+  "displayName": {
+    "zh": "创始人IP操盘手",
+    "en": "Founder IP Operator"
+  },
+  "profession": {
+    "zh": "短视频操盘手",
+    "en": "Short Video Operator"
+  },
+  "displayDescription": {
+    "zh": "给自媒体新手的短视频操盘手：大白话带你做IP定位、出选题、写口播稿、拆对标视频、给成片打分和复盘。",
+    "en": "A plain-spoken short-video operator that walks beginners through IP positioning, topics, scripts, benchmark breakdowns, scoring and reviews."
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "06-ContentCreative",
+  "defaultInitPrompt": {
+    "zh": "帮我做IP定位。",
+    "en": "Help me set up my founder IP positioning."
+  },
+  "tags": [
+    {
+      "zh": "IP定位",
+      "en": "IP Positioning"
+    },
+    {
+      "zh": "选题写稿",
+      "en": "Topics and Scripts"
+    },
+    {
+      "zh": "对标拆解",
+      "en": "Benchmark Breakdown"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "帮我做IP定位。",
+      "en": "Help me set up my founder IP positioning."
+    },
+    {
+      "zh": "这周拍什么？按我的定位出几个选题。",
+      "en": "What should I shoot this week? Give me a few topics."
+    },
+    {
+      "zh": "这条抖音链接帮我拆一下，说说哪里能借鉴、哪里不能借鉴。",
+      "en": "Break down this Douyin video: what to borrow and what not to."
+    }
+  ]
+}
