@@ -119,6 +119,13 @@ def inspect_environment(check_network: bool = True) -> dict[str, object]:
         "reachable": douyin_reachable() if check_network else None,
     }
     adapters = {
+        "socai": command_or_path(
+            ["socai"],
+            [
+                home / ".socai/bin/socai",
+                home / ".socai/bin/socai.exe",
+            ],
+        ),
         "Agent Reach": command_or_path(
             ["agent-reach"],
             [
@@ -237,6 +244,16 @@ def render_markdown(report: dict[str, object]) -> str:
     else:
         lines.append("- 直接读能拿到标题文案、互动数和封面；要听写视频里说了什么，要装好上面说的 Node.js")
     lines.append("- 读不出来，或者是小红书、B站、视频号的视频：在App里把视频保存下来发过来（抖音是点“分享”、再点“保存本地”；要上面的“读视频”能用）")
+
+    lines.extend(["", "## 看同行近况和评论区（socai，可选）", ""])
+    socai = report["external_adapters"]["socai"]
+    if socai["available"]:
+        lines.append("- socai：已装好。出选题前会用它看同行最近在抖音、小红书发了什么、数据怎么样，拆对标和复盘时读评论区")
+        lines.append("- 第一次用时，Chrome 会弹一个“允许连接”的提示，点允许就行；它只看不动，不会替你点赞、评论、关注")
+    else:
+        lines.append("- socai：没装，不影响，看同行近况会改用联网搜索和你发来的链接")
+        lines.append("- 想看得更准（同行最近发了什么、评论区在说什么），可以装上它：苹果和Windows电脑能装，打开 socai.io 的安装页照着装，装好说一句“帮我检查一下”")
+        lines.append("- 视频号它读不了，只管抖音和小红书")
 
     lines.extend(["", "## 当前平台", ""])
     for name, item in report["clients"].items():
