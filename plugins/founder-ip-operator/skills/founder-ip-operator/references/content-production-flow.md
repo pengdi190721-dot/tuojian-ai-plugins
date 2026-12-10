@@ -5,11 +5,11 @@
 | 环节 | 输入 | 产物 | 通过条件 | 方法 |
 |---|---|---|---|---|
 | 看行情 | 对标账号或同类博主 | 行情速览（对标近14天或同类近7天在讲什么，附来源日期） | 实际看过或搜过，看不到就如实说 | [选题雷达](topic-radar.md)第0步 |
-| 选题 | 想法、真实素材、行情 | 选题卡，附常规拍法和创意拍法 | 70分以上，有这位老板独有的角度；拍法由老板选定 | [选题雷达与评分](topic-radar.md)、[创意发散](creative-ideation.md) |
+| 选题 | 想法、真实素材、行情 | 选题卡，附常规拍法和创意拍法 | 70分以上，有这位老板独有的角度；拍法由老板选定 | [选题雷达与评分](topic-radar.md)、[创意发散](creative-ideation.md)、[爆款选题方法](viral-topic-methods.md) |
 | 对标拆解（可选） | 单条对标视频、档案和素材 | 对标卡、原创映射 | 只迁移结构与节奏，已换成本人真实素材 | [对标视频拆解改写](benchmark-remix.md) |
 | 调研 | 选题卡 | 研究简报 | 关键事实有直接来源 | [选题调研与事实核验](topic-research.md) |
-| 写稿 | 简报、表达档案、案例、已采纳规则 | 拍摄版（完整稿、开头备选、提问卡）和纯文字版 | 能自然说出口、无虚构，开头和结构检查通过，两份逐句一致 | [文案交付](script-delivery.md)、[口播与Vlog结构](script-structures.md)、[开头、结构与封面配合](opening-and-structure.md)、[现场提问与提示卡](on-set-interview.md) |
-| 拍摄 | 稿件、提问卡 | 原始视频 | 收音清楚、本人认可 | [影像与运营执行](production-and-operations.md) |
+| 写稿 | 简报、表达档案、案例、已采纳规则 | 拍摄版（完整稿、开头备选、提问卡）和纯文字版 | 能自然说出口、无虚构，开头和结构检查通过，标了脚本类型和钩子，两份逐句一致 | [文案交付](script-delivery.md)、[四类脚本](script-types.md)、[口播与Vlog结构](script-structures.md)、[开头、结构与封面配合](opening-and-structure.md)、[钩子、骨架与情绪刺点](hooks-skeleton-triggers.md)、[现场提问与提示卡](on-set-interview.md) |
+| 拍摄 | 稿件、提问卡 | 原始视频 | 收音清楚、本人认可 | [影像与运营执行](production-and-operations.md)、[写稿与拍摄基本功](writing-and-shooting-craft.md) |
 | 成片评分 | 成片 | 评分、时间码证据、三项优先修改 | 无发布阻断项，关键问题已处理 | [成片评分教练](pre-publish-review.md) |
 | 发布包装 | 通过评分的成片和封面 | 各平台标题、简介、话题 | 和内容一致，平台规则复核过，符合平台调性 | [三平台执行流程](platform-distribution-and-rules.md)、[平台调性](platform-tonality.md) |
 | 投流（可选） | 已发布的视频（抖音、小红书先跑过自然流量；视频号起号期可做门面数据）、老板定的目标和预算 | 投前确认卡、投放方案、盯盘表 | 目标由老板选定，止损线和观察时间写清，合规自查通过 | [付费投流](paid-traffic.md) |
